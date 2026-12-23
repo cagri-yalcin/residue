@@ -12,7 +12,8 @@ const MOST = 200 * 1024 * 1024;
 if (isMainThread) process.exitCode = await main(process.argv.slice(2));
 else {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
-  const maps = fileURLToPath(new URL("cmaps/", import.meta.resolve("pdfjs-dist/package.json")));
+  const maps = fileURLToPath(new URL("cmaps/", import.meta.resolve("pdfjs-dist/package.json")))
+    .replaceAll("\\", "/"); // pdf.js wants its folders to end with this one, on Windows too
   const report = await read(new Uint8Array(await readFile(workerData)), basename(workerData), pdfjs, { cMapUrl: maps, cMapPacked: true });
   parentPort.postMessage({ report: { ...report }, verdict: verdict(report) });
 }
