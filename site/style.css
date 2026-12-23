@@ -1,0 +1,72 @@
+@font-face { font-family: "Courier Prime"; src: url("vendor/courier-prime.woff2"); }
+@font-face { font-family: "Courier Prime"; src: url("vendor/courier-prime-ext.woff2"); unicode-range: U+100-2FF, U+1E00-1EFF, U+20A0-20CF; }
+@font-face { font-family: "Courier Prime"; font-weight: 700; src: url("vendor/courier-prime-bold.woff2"); }
+@font-face { font-family: "Instrument Sans"; font-weight: 400 700; src: url("vendor/instrument-sans.woff2"); }
+@font-face { font-family: "Instrument Sans"; font-weight: 400 700; src: url("vendor/instrument-sans-ext.woff2"); unicode-range: U+100-2FF, U+1E00-1EFF, U+20A0-20CF; }
+
+/* A light table: grey-green glass, a white sheet on it, and violet carbon where something shows through. */
+:root {
+  --glass: #d3dedb;
+  --sheet: #ffffff;
+  --ink: #10262b;
+  --quiet: #48615f;
+  --carbon: #6b1f9c;
+  --carbon-pale: #f1e8f8;
+  --line: #a9bdb8;
+  --typed: "Courier Prime", "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+html { background: var(--glass); color: var(--ink); font: 1.0625rem/1.55 "Instrument Sans", system-ui, sans-serif; }
+body { margin: 0; }
+main { max-width: 62rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+h1 { font: 700 clamp(2rem, 5.4vw, 3.5rem)/1.08 var(--typed); letter-spacing: -.03em; max-width: 17em; margin: 0 0 1.25rem; text-wrap: balance; }
+main > header p { max-width: 38rem; margin: 0 0 2.25rem; font-size: 1.1875rem; }
+h2 { font: 700 1.375rem/1.25 var(--typed); margin: 0; }
+a { color: var(--carbon); }
+:focus-visible, .drop:focus-within { outline: 3px solid var(--carbon); outline-offset: 3px; }
+
+.drop { display: grid; gap: .25rem; padding: 1.75rem; border: 2px dashed var(--quiet); cursor: pointer; }
+.drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.drop strong { font-size: 1.25rem; }
+.drop span { color: var(--quiet); max-width: 40rem; }
+.drop:hover, .drop.over { background: #e4ece9; border-color: var(--carbon); }
+.examples { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.1rem; margin: 1rem 0 2.5rem; }
+.examples span { color: var(--quiet); }
+.examples button { font: inherit; color: var(--carbon); background: none; border: 0; padding: .2rem 0; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+.examples button:hover { text-decoration-thickness: 2px; }
+
+.sheet { background: var(--sheet); padding: clamp(1.25rem, 4vw, 3rem); margin-bottom: 2rem; box-shadow: 0 1px 0 var(--line), 0 0 60px #ffffffb0; }
+.sheet .name { margin: 0 0 .35rem; color: var(--quiet); overflow-wrap: anywhere; }
+.verdict { font-size: clamp(1.375rem, 3vw, 1.875rem); text-wrap: balance; }
+.meaning { margin: .5rem 0 0; max-width: 40rem; }
+.meaning:empty { display: none; }
+.content { list-style: none; margin: 0; padding: 0; }
+.content li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: .5rem 2rem; padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.content li:first-child { margin-top: 2rem; }
+.content h3 { font-size: 1.0625rem; line-height: 1.35; margin: 0 0 .25rem; }
+.content .where { color: var(--quiet); margin: 0; font-size: .9375rem; overflow-wrap: anywhere; }
+.carbon { font: 1.0625rem/1.5 var(--typed); color: var(--carbon); background: var(--carbon-pale); margin: 0; padding: .7rem .9rem .5rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.carbon span { display: block; }
+.remove { margin: .6rem 0 0; font-size: .9375rem; }
+.rest { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1rem; }
+.content:not(:empty) + .rest { margin-top: 0; }
+.rest summary { cursor: pointer; }
+.rest ul { margin: .75rem 0 0; padding: 0; list-style: none; }
+.rest li { padding: .35rem 0; overflow-wrap: anywhere; }
+.rest li span { color: var(--quiet); }
+
+.about { max-width: 48rem; margin-top: 3.5rem; }
+.about dl { margin: 1rem 0 1.5rem; }
+.about dl div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .5rem 0; }
+.about dt { font-weight: 650; }
+.about dd { margin: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .carbon { animation: through .9s ease-out both; }
+  @keyframes through { from { color: transparent; background: transparent; } }
+}
+@media (max-width: 42rem) {
+  main { padding-top: 2rem; }
+  .content li { grid-template-columns: 1fr; }
+  .about dl div { grid-template-columns: 1fr; gap: 0; }
+}

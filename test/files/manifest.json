@@ -1,0 +1,626 @@
+[
+ {
+  "file": "word-deleted.left.docx",
+  "title": "Deleted text",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-deleted-libreoffice.left.docx",
+  "title": "Deleted text",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-deleted.clean.docx",
+  "title": "Deleted text",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-deleted-libreoffice.clean.docx",
+  "title": "Deleted text",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-hidden.left.docx",
+  "title": "Hidden text",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-hidden-libreoffice.left.docx",
+  "title": "Hidden text",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-hidden.clean.docx",
+  "title": "Hidden text",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-hidden-libreoffice.clean.docx",
+  "title": "Hidden text",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-white.left.docx",
+  "title": "Text nobody can see",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-white-libreoffice.left.docx",
+  "title": "Text nobody can see",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-white.clean.docx",
+  "title": "Text nobody can see",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-white-libreoffice.clean.docx",
+  "title": "Text nobody can see",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-comment.left.docx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-comment-libreoffice.left.docx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-comment.clean.docx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-comment-libreoffice.clean.docx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-author.left.docx",
+  "title": "Names in the properties",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "word-author.clean.docx",
+  "title": "Names in the properties",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "word-cropped.left.docx",
+  "title": "cropped pictures",
+  "secret": "stored whole",
+  "left": true
+ },
+ {
+  "file": "word-cropped-libreoffice.left.docx",
+  "title": "cropped pictures",
+  "secret": "stored whole",
+  "left": true
+ },
+ {
+  "file": "word-cropped.clean.docx",
+  "title": "cropped pictures",
+  "secret": "stored whole",
+  "left": false
+ },
+ {
+  "file": "word-cropped-libreoffice.clean.docx",
+  "title": "cropped pictures",
+  "secret": "stored whole",
+  "left": false
+ },
+ {
+  "file": "excel-hidden-sheet.left.xlsx",
+  "title": "A hidden sheet",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-hidden-sheet-libreoffice.left.xlsx",
+  "title": "A hidden sheet",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-hidden-sheet.clean.xlsx",
+  "title": "A hidden sheet",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-hidden-sheet-libreoffice.clean.xlsx",
+  "title": "A hidden sheet",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-very-hidden.left.xlsx",
+  "title": "does not even list",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-very-hidden.clean.xlsx",
+  "title": "does not even list",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-rows.left.xlsx",
+  "title": "Hidden rows",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-rows-libreoffice.left.xlsx",
+  "title": "Hidden rows",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-rows.clean.xlsx",
+  "title": "Hidden rows",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-rows-libreoffice.clean.xlsx",
+  "title": "Hidden rows",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-column.left.xlsx",
+  "title": "Hidden columns",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-column-libreoffice.left.xlsx",
+  "title": "Hidden columns",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-column.clean.xlsx",
+  "title": "Hidden columns",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-column-libreoffice.clean.xlsx",
+  "title": "Hidden columns",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-white.left.xlsx",
+  "title": "Cells nobody can see",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-white-libreoffice.left.xlsx",
+  "title": "Cells nobody can see",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-white.clean.xlsx",
+  "title": "Cells nobody can see",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-white-libreoffice.clean.xlsx",
+  "title": "Cells nobody can see",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-note.left.xlsx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-note-libreoffice.left.xlsx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-note.clean.xlsx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-note-libreoffice.clean.xlsx",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-xlsxwriter.left.xlsx",
+  "title": "does not even list",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-xlsxwriter.clean.xlsx",
+  "title": "does not even list",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-pivot.left.xlsx",
+  "title": "behind a pivot table",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-pivot.clean.xlsx",
+  "title": "behind a pivot table",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-orphan.left.xlsx",
+  "title": "no longer exist",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-orphan.clean.xlsx",
+  "title": "no longer exist",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "excel-link.left.xlsx",
+  "title": "from another workbook",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "excel-link.clean.xlsx",
+  "title": "from another workbook",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-hidden.left.pptx",
+  "title": "A hidden slide",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-hidden-libreoffice.left.pptx",
+  "title": "A hidden slide",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-hidden.clean.pptx",
+  "title": "A hidden slide",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-hidden-libreoffice.clean.pptx",
+  "title": "A hidden slide",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-notes.left.pptx",
+  "title": "Notes of the speaker",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-notes-libreoffice.left.pptx",
+  "title": "Notes of the speaker",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-notes.clean.pptx",
+  "title": "Notes of the speaker",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-notes-libreoffice.clean.pptx",
+  "title": "Notes of the speaker",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-beside.left.pptx",
+  "title": "beside the slide",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-beside-libreoffice.left.pptx",
+  "title": "beside the slide",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-beside.clean.pptx",
+  "title": "beside the slide",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-beside-libreoffice.clean.pptx",
+  "title": "beside the slide",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "slides-chart.left.pptx",
+  "title": "A whole file inside",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "slides-chart.clean.pptx",
+  "title": "A whole file inside",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-box.left.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-box.clean.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-box-form.left.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-box-form.clean.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-picture.left.pdf",
+  "title": "under a box or a picture",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-picture.clean.pdf",
+  "title": "under a box or a picture",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-white.left.pdf",
+  "title": "in the colour of",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-white.clean.pdf",
+  "title": "in the colour of",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-box-comment.left.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-box-comment.clean.pdf",
+  "title": "under a box",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-earlier.left.pdf",
+  "title": "earlier version",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-earlier.clean.pdf",
+  "title": "earlier version",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-cropped.left.pdf",
+  "title": "beside the visible page",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-cropped.clean.pdf",
+  "title": "beside the visible page",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-layer.left.pdf",
+  "title": "switched off",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-layer.clean.pdf",
+  "title": "switched off",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-comment.left.pdf",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-comment.clean.pdf",
+  "title": "Comments",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-attachment.left.pdf",
+  "title": "attached to the PDF",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-attachment.clean.pdf",
+  "title": "attached to the PDF",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-white-word.left.pdf",
+  "title": "in the colour of",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-white-word.clean.pdf",
+  "title": "in the colour of",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-web.left.pdf",
+  "title": "earlier version",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "pdf-web.clean.pdf",
+  "title": "earlier version",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "pdf-photo.left.pdf",
+  "title": "The place where",
+  "secret": "41.00820",
+  "left": true
+ },
+ {
+  "file": "pdf-photo.clean.pdf",
+  "title": "The place where",
+  "secret": "41.00820",
+  "left": false
+ },
+ {
+  "file": "photo-place.left.jpg",
+  "title": "The place where",
+  "secret": "41.00820, 28.97837",
+  "left": true
+ },
+ {
+  "file": "photo-place.clean.jpg",
+  "title": "The place where",
+  "secret": "41.00820, 28.97837",
+  "left": false
+ },
+ {
+  "file": "photo-preview.left.jpg",
+  "title": "before it was cropped",
+  "secret": "120 \u00d7 160",
+  "left": true
+ },
+ {
+  "file": "photo-preview.clean.jpg",
+  "title": "before it was cropped",
+  "secret": "120 \u00d7 160",
+  "left": false
+ },
+ {
+  "file": "photo-film.left.jpg",
+  "title": "A film behind",
+  "secret": "5,012 bytes",
+  "left": true
+ },
+ {
+  "file": "photo-film.clean.jpg",
+  "title": "A film behind",
+  "secret": "5,012 bytes",
+  "left": false
+ },
+ {
+  "file": "picture-prompt.left.png",
+  "title": "instructions for the picture generator",
+  "secret": "SECRET",
+  "left": true
+ },
+ {
+  "file": "picture-prompt.clean.png",
+  "title": "instructions for the picture generator",
+  "secret": "SECRET",
+  "left": false
+ },
+ {
+  "file": "picture-behind.left.png",
+  "title": "Data behind the end",
+  "secret": "480 bytes",
+  "left": true
+ },
+ {
+  "file": "picture-behind.clean.png",
+  "title": "Data behind the end",
+  "secret": "480 bytes",
+  "left": false
+ },
+ {
+  "file": "picture-place.left.webp",
+  "title": "The place where",
+  "secret": "41.00820",
+  "left": true
+ },
+ {
+  "file": "picture-place.clean.webp",
+  "title": "The place where",
+  "secret": "41.00820",
+  "left": false
+ }
+]

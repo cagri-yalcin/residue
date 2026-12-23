@@ -1,0 +1,25 @@
+{
+  "name": "residue",
+  "version": "0.1.0",
+  "description": "What is still inside the file you are about to send? Deleted text, hidden sheets, text under black boxes, the place in a photo. Runs in the browser.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "residue": "bin/residue.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@fontsource/courier-prime": "^5.2.0",
+    "@fontsource-variable/instrument-sans": "^5.2.0"
+  },
+  "scripts": {
+    "vendor": "node scripts/vendor.js",
+    "test": "node --test"
+  }
+}

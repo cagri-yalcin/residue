@@ -1,0 +1,4 @@
+node_modules/
+site/vendor/
+__pycache__/
+*.html.bak

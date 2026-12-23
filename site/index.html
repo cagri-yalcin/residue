@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Residue: what is still inside your file?</title>
+<meta name="description" content="Deleted sentences, hidden sheets, text under black boxes, the place in a photo. Look before you send. Your file stays on your computer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 1h7l3 3v11H3z' fill='%23fff' stroke='%2310262b'/%3E%3Cpath d='M5 8h6M5 11h4' stroke='%237a1fa2' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>What is still inside the file you are about to send?</h1>
+    <p>Deleting a sentence, hiding a sheet or drawing a black box often changes only what you see. Drop the file here and read what the other side could.</p>
+  </header>
+
+  <section class="desk" aria-label="Your file">
+    <label class="drop" id="drop">
+      <input type="file" id="file" multiple accept=".docx,.xlsx,.pptx,.docm,.xlsm,.pptm,.pdf,.jpg,.jpeg,.png,.webp">
+      <strong>Choose a file, or drop it here</strong>
+      <span>Word, Excel, PowerPoint, PDF, JPEG, PNG, WebP. It stays on your computer: this page has no server to send it to.</span>
+    </label>
+    <div class="examples">
+      <span>Or open an example:</span>
+      <button type="button" data-example="offer.docx">an offer</button>
+      <button type="button" data-example="price-list.xlsx">a price list</button>
+      <button type="button" data-example="report.pdf">a blacked-out report</button>
+      <button type="button" data-example="our-year.pptx">a presentation</button>
+      <button type="button" data-example="photo.jpg">a photo</button>
+    </div>
+  </section>
+
+  <div id="results" aria-live="polite"></div>
+  <template id="sheet">
+    <article class="sheet">
+      <header>
+        <p class="name"></p>
+        <h2 class="verdict"></h2>
+        <p class="meaning"></p>
+      </header>
+      <ol class="content"></ol>
+      <details class="rest"><summary></summary><ul></ul></details>
+    </article>
+  </template>
+
+  <section class="about">
+    <h2>What it looks for</h2>
+    <dl>
+      <div><dt>Word</dt><dd>deleted and moved text, comments, hidden and white text, whole pictures behind a crop, files inside the file, names</dd></div>
+      <div><dt>Excel</dt><dd>hidden sheets, rows and columns, invisible cells, the rows behind a pivot table, values from other workbooks, database connections, comments</dd></div>
+      <div><dt>PowerPoint</dt><dd>hidden slides, notes of the speaker, things beside the slide, the workbook behind a chart, comments</dd></div>
+      <div><dt>PDF</dt><dd>text under boxes and pictures, white text, earlier versions, layers, text cut off by a crop, attachments, comments</dd></div>
+      <div><dt>Pictures</dt><dd>the place, names, a preview from before the crop, films and data behind the end, prompts of picture generators</dd></div>
+    </dl>
+    <p>It does not change your file. If it finds nothing, it found none of these; it cannot know what you meant to keep to yourself.</p>
+    <p><a href="https://github.com/cagri-yalcin/residue">Source code, tests and limits</a></p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
